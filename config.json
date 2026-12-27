@@ -1,10 +1,10 @@
 {
-  "latestVersionCode": 3,
-  "latestVersionName": "1.2.0",
+  "latestVersionCode": 4,
+  "latestVersionName": "1.3.0",
   "minVersionCode": 1,
   "forceUpdate": false,
   "apkDownloadUrl": "https://github.com/sahilsxnghtech/crownroll-updates/releases/latest/download/CrownRoll.apk",
-  "changelog": "Royal Chess Online & LAN 1v1 (Chat, Emoji Reactions & Voice!), Bot levels up to Extreme+, unique thrilling SFX per piece (Knight horse gallop & neigh!), 2D/3D pieces, 12 Chess themes, 12 Snakes & Ladders themes & improved Update Checker!",
+  "changelog": "Turn-anchored Dice beside active player! 12 Horror & Adventure Snakes & Ladders themes (cobwebs, mist, embers & aurora), quick Ludo 16-theme switcher, Pass & Play keeps running for 2nd/3rd/4th place, gleaming 1st/2nd/3rd medal crests in yards & cards, and confetti + crowd-cheer celebration SFX!",
   "announcement": "",
   "announcementUrl": "https://www.instagram.com/sahilsxngh/",
   "maintenance": false,

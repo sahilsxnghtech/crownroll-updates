@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/sahilsxnghtech/crownroll-updates/releases/latest/download/CrownRoll.apk">
-    <img src="https://img.shields.io/badge/Download%20APK-v1.2.0-FFD60A?style=for-the-badge&logo=android&logoColor=281800" alt="Download CrownRoll APK" />
+    <img src="https://img.shields.io/badge/Download%20APK-v1.3.0-FFD60A?style=for-the-badge&logo=android&logoColor=281800" alt="Download CrownRoll APK" />
   </a>
   <img src="https://img.shields.io/badge/Android-7.0%2B-00F5A0?style=for-the-badge&logo=android&logoColor=00261A" alt="Android 7.0+" />
   <img src="https://img.shields.io/badge/Size-12.5%20MB-38BDF8?style=for-the-badge" alt="12.5 MB" />
@@ -60,7 +60,7 @@
 ---
 
 ## 📥 How to Install
-1. Tap **[Download CrownRoll.apk (v1.2.0)](https://github.com/sahilsxnghtech/crownroll-updates/releases/latest/download/CrownRoll.apk)**.
+1. Tap **[Download CrownRoll.apk (v1.3.0)](https://github.com/sahilsxnghtech/crownroll-updates/releases/latest/download/CrownRoll.apk)**.
 2. Open the downloaded file on your Android phone (Android 7.0+).
 3. If prompted, allow **Install unknown apps** for your browser.
 4. Enjoy playing **100% free** with friends nearby or worldwide!
