@@ -1,0 +1,17 @@
+{
+  "latestVersionCode": 3,
+  "latestVersionName": "1.2.0",
+  "minVersionCode": 1,
+  "forceUpdate": false,
+  "apkDownloadUrl": "https://github.com/sahilsxngh/crownroll-updates/releases/latest/download/CrownRoll.apk",
+  "changelog": "Royal Chess Online & LAN 1v1 (Chat, Emoji Reactions & Voice!), Bot levels up to Extreme+, unique thrilling SFX per piece (Knight horse gallop & neigh!), 2D/3D pieces, 12 Chess themes, 12 Snakes & Ladders themes & improved Update Checker!",
+  "announcement": "",
+  "announcementUrl": "https://www.instagram.com/sahilsxngh/",
+  "maintenance": false,
+  "maintenanceMessage": "CrownRoll is under brief maintenance. Please check back soon!",
+  "mqttBrokers": [
+    "broker.emqx.io",
+    "broker.hivemq.com",
+    "test.mosquitto.org"
+  ]
+}

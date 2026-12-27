@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrownRoll — Ludo, Snakes & Ladders & Royal Chess (Free Android APK)</title>
+  <meta name="description" content="Download CrownRoll v1.2.0 free for Android! Play Ludo, Jumanji Snakes & Ladders, and 2D/3D Royal Chess offline on Wi-Fi/Hotspot or online with Voice, Chat & Emoji Reactions. 60+ Themes. Zero Ads." />
+  <meta name="keywords" content="CrownRoll, Ludo APK, Snakes and Ladders Android, Chess 3D APK, offline multiplayer Ludo, hotspot Ludo, free board game Android, sahilsxngh" />
+  <meta property="og:title" content="CrownRoll — 3-in-1 Ludo, Snakes & Ladders & Royal Chess (Free APK)" />
+  <meta property="og:description" content="12.5 MB • Zero Ads • Offline Wi-Fi/Hotspot & Online Rooms • Voice & Emoji Chat • 60+ Themes • Chess Bot up to Extreme+!" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#050814" />
+  <style>
+    :root {
+      --bg: #03050d;
+      --gold: #ffd60a;
+      --gold-soft: #ffe873;
+      --cyan: #00f0ff;
+      --ruby: #ff2e63;
+      --emerald: #00f5a0;
+      --glass: rgba(255, 255, 255, 0.08);
+      --glass-border: rgba(255, 255, 255, 0.22);
+      --text: #f8fafc;
+      --muted: #cbd5e1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background:
+        radial-gradient(circle at 12% 10%, rgba(255, 214, 10, 0.22), transparent 40%),
+        radial-gradient(circle at 88% 22%, rgba(0, 240, 255, 0.20), transparent 38%),
+        radial-gradient(circle at 20% 85%, rgba(255, 46, 99, 0.16), transparent 42%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 28px 18px 64px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 14px; border-radius: 999px;
+      background: var(--glass); border: 1px solid var(--glass-border);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      font-size: 13px; color: var(--gold-soft); font-weight: 600;
+    }
+    .hero { text-align: center; padding: 36px 0 32px; }
+    .crown {
+      width: 78px; height: 78px; margin: 18px auto 18px;
+      border-radius: 24px;
+      background: linear-gradient(135deg, #fff099, #ffd60a, #b8860b);
+      display: grid; place-items: center; font-size: 40px;
+      box-shadow: 0 18px 46px rgba(255, 214, 10, 0.35);
+      border: 2px solid rgba(255,255,255,0.75);
+    }
+    h1 {
+      font-size: clamp(36px, 7vw, 58px); letter-spacing: -1.4px;
+      font-weight: 800; line-height: 1.05;
+    }
+    .sub {
+      max-width: 640px; margin: 14px auto 26px;
+      color: var(--muted); font-size: clamp(16px, 2.8vw, 19px);
+    }
+    .cta-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 15px 28px; border-radius: 18px; text-decoration: none;
+      font-weight: 800; font-size: 17px; transition: transform .16s ease, box-shadow .16s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary {
+      background: linear-gradient(180deg, #ffe873, #ffd60a, #d4a21a);
+      color: #261600;
+      border: 1.5px solid rgba(255,255,255,0.78);
+      box-shadow: 0 14px 36px rgba(255, 214, 10, 0.38);
+    }
+    .btn-secondary {
+      background: var(--glass); color: var(--text);
+      border: 1px solid var(--glass-border);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+    }
+    .meta { margin-top: 14px; font-size: 13px; color: #94a3b8; }
+    .grid {
+      display: grid; gap: 14px; margin-top: 34px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .card {
+      background: linear-gradient(145deg, rgba(255,255,255,0.12), rgba(255,255,255,0.04));
+      border: 1px solid var(--glass-border);
+      border-radius: 22px; padding: 20px;
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 12px 32px rgba(0,0,0,0.35);
+    }
+    .card h3 { font-size: 19px; margin-bottom: 6px; color: var(--gold-soft); }
+    .card p { font-size: 14.5px; color: var(--muted); }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 26px; }
+    .pill {
+      padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);
+      color: #e2e8f0;
+    }
+    .steps { margin-top: 30px; }
+    .steps ol { padding-left: 20px; color: var(--muted); font-size: 15px; display: grid; gap: 6px; }
+    footer {
+      margin-top: 42px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.12);
+      text-align: center; color: #94a3b8; font-size: 14px;
+    }
+    .socials { display: flex; justify-content: center; gap: 10px; margin: 12px 0; flex-wrap: wrap; }
+    .socials a {
+      color: var(--text); text-decoration: none; font-weight: 700; font-size: 14px;
+      padding: 8px 16px; border-radius: 999px;
+      background: var(--glass); border: 1px solid var(--glass-border);
+    }
+    .socials a:hover { border-color: var(--gold); color: var(--gold-soft); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="badge">✨ v1.2.0 Live • 100% Free • Zero Ads • Android 7.0+</div>
+      <div class="crown">👑</div>
+      <h1>CrownRoll</h1>
+      <p class="sub">
+        <strong>Ludo</strong>, <strong>Jumanji Snakes &amp; Ladders</strong>, and <strong>2D/3D Royal Chess</strong>
+        in one tiny 12.5 MB app. Play <strong>offline on Wi-Fi/Hotspot</strong> or <strong>online worldwide</strong>
+        with Voice Chat, Text Chat &amp; Live Emoji Reactions!
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/sahilsxngh/crownroll-updates/releases/latest/download/CrownRoll.apk">
+          ⬇️ Download APK (12.5 MB)
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/sahilsxngh/crownroll-updates/releases">
+          📋 All Releases
+        </a>
+      </div>
+      <div class="meta">No account required • No ads • Safe direct GitHub release • Auto-updates built in</div>
+      <div class="pill-row">
+        <span class="pill">🎲 Ludo 1v1–1v1v1v1</span>
+        <span class="pill">🐍 Alive Jumanji Snakes</span>
+        <span class="pill">♟️ Chess 2D &amp; 3D</span>
+        <span class="pill">🔥 Bot up to Extreme+</span>
+        <span class="pill">🎤 Voice &amp; Emoji Chat</span>
+        <span class="pill">🎨 60+ Themes</span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>🎲 Classic Ludo</h3>
+        <p>Solo vs Bots, Pass &amp; Play, Offline LAN/Hotspot &amp; Online Rooms. Smooth dice &amp; hopping animations, auto-move single option, house rules &amp; 16 Liquid Glass/AMOLED themes.</p>
+      </div>
+      <div class="card">
+        <h3>🐍 Jumanji Snakes &amp; Ladders</h3>
+        <p>Slithering, tongue-flicking snakes with realistic hiss, bite &amp; slide sounds! 12 gorgeous board themes from Amazon Emerald &amp; Volcano Lava to AMOLED Gold.</p>
+      </div>
+      <div class="card">
+        <h3>♟️ Royal Chess (2D &amp; 3D)</h3>
+        <p>Online &amp; LAN 1v1 plus Offline Pass &amp; Play and 6 Bot levels up to <strong>Extreme+</strong>. Thrilling piece-specific sounds — Knight horse gallop &amp; neigh, Rook slam, Queen harp &amp; King horn!</p>
+      </div>
+      <div class="card">
+        <h3>💬 Voice, Chat &amp; Live Reactions</h3>
+        <p>Stay connected in every Online &amp; LAN match with push-to-talk Voice Chat (manual mic on/off), full Emoji Text Chat, and live Emoji Reactions with sound effects.</p>
+      </div>
+      <div class="card">
+        <h3>✨ Liquid Glass &amp; AMOLED Studio</h3>
+        <p>Dedicated Light/Dark switch, 16 UI themes, 12 Dice themes, 10 Token/Goat themes, 12 Snakes themes, 12 Chess themes &amp; live custom Color Studio sliders.</p>
+      </div>
+      <div class="card">
+        <h3>⚡ Built-in Auto-Updater</h3>
+        <p>Install once and get every new game mode, theme, and feature right inside CrownRoll — no need to hunt for new links.</p>
+      </div>
+    </div>
+
+    <div class="card steps">
+      <h3>🛠️ Want the Source Code? Run It Your Own Way!</h3>
+      <p style="margin-bottom: 14px;">
+        Want to customize <strong>CrownRoll</strong> with your own name, themes, rules, or private group version?
+        Full native Android Kotlin source code is available — <strong>DM <code>CODE</code> to @sahilsxngh on Instagram!</strong>
+      </p>
+      <a class="btn btn-secondary" href="https://www.instagram.com/sahilsxngh/" target="_blank" rel="noopener">
+        📩 DM @sahilsxngh for Source Code
+      </a>
+    </div>
+
+    <div class="card steps">
+      <h3>📲 Quick Install (30 seconds)</h3>
+      <ol>
+        <li>Tap <strong>Download APK</strong> above to save <code>CrownRoll.apk</code>.</li>
+        <li>Open the downloaded file on your Android phone.</li>
+        <li>Allow <strong>Install unknown apps</strong> for your browser when prompted.</li>
+        <li>Open <strong>CrownRoll</strong>, pick Ludo, Snakes &amp; Ladders, or Chess &amp; invite your friends!</li>
+      </ol>
+    </div>
+
+    <footer>
+      <div>Built with ❤️ by <strong>Sahil Singh (@sahilsxngh)</strong></div>
+      <div class="socials">
+        <a href="https://www.instagram.com/sahilsxngh/" target="_blank" rel="noopener">📸 Instagram</a>
+        <a href="https://www.youtube.com/@sahilsxngh" target="_blank" rel="noopener">▶️ YouTube</a>
+        <a href="https://x.com/sahilsxngh" target="_blank" rel="noopener">𝕏 X / Twitter</a>
+      </div>
+      <div>Share this page link with friends so everyone gets the latest version!</div>
+    </footer>
+  </div>
+</body>
+</html>
