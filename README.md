@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://sahilsxnghtech.github.io/crownroll-updates/preview.jpg" alt="CrownRoll — Ludo, Snakes & Ladders & 2D/3D Chess" width="100%" />
+</p>
+
 # CrownRoll — Ludo, Snakes & Ladders & Royal Chess (3-in-1 Android Game)
 
 <p align="center">
